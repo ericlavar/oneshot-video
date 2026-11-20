@@ -77,11 +77,10 @@ Two reports check every render line by line before you see it: one for the openi
 
 ```bash
 brew install hydra-hq/tap/cutroom
-cutroom setup
 cutroom doctor
 ```
 
-The formula puts the source in Homebrew's folder and `cutroom` on the PATH. `cutroom setup` fills `$(brew --prefix)/var/cutroom` with the Python environment, the models and Remotion, so every user of the Mac shares one copy. Any `cutroom` command links the skill into that user's Claude Code.
+The formula puts the source in Homebrew's folder and `cutroom` on the PATH, then runs `cutroom setup --prefix $(brew --prefix)/var/cutroom`, which fills that folder with the Python environment, the models and Remotion, so every user of the Mac shares one copy. Run that line again if the install's last step did not finish. Any `cutroom` command links the skill into that user's Claude Code.
 
 </details>
 
