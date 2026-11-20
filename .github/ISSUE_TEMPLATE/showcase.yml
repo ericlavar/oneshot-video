@@ -1,5 +1,5 @@
 name: Show what you made
-description: Share a video you made with oneshot-video. The best ones go into the README gallery.
+description: Share a video you made with cutroom. The best ones go into the README.
 labels: [showcase]
 body:
   - type: input
@@ -9,11 +9,11 @@ body:
     validations:
       required: true
   - type: dropdown
-    id: mode
+    id: job
     attributes:
-      label: Mode
-      options: [Clips, Full edit, Full edit + clips, From scratch]
+      label: Job
+      options: [Cut, Edit, Make]
   - type: textarea
     id: how
     attributes:
-      label: What did you ask for, and what did you change by hand?
+      label: What did you ask for? What did you change by hand?

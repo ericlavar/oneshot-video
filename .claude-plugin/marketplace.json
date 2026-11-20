@@ -1,15 +1,18 @@
 {
-  "name": "oneshot-video",
-  "description": "oneshot-video: a local AI video studio skill for Claude Code and other agents.",
+  "name": "cutroom",
+  "description": "cutroom: a local video tool for Claude Code and other agents.",
   "owner": {
     "name": "Karlo Vrancic",
     "url": "https://github.com/kvrancic"
   },
   "plugins": [
     {
-      "name": "oneshot-video",
+      "name": "cutroom",
       "source": "./",
-      "description": "One-shot AI video studio: full edits, viral clips and promos, with Premiere / Final Cut / Resolve hand-back."
+      "description": "A video tool for coding agents on a Mac. It cuts short clips out of a long recording, edits a whole talk into one finished video and makes a video from a script, each for a named audience. Hands timelines back to Premiere Pro and Final Cut Pro."
     }
-  ]
+  ],
+  "renames": {
+    "oneshot-video": "cutroom"
+  }
 }

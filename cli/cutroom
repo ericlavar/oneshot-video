@@ -1,0 +1,20 @@
+#!/bin/sh
+# The cutroom command. It finds the source folder it lives in (following links) and runs the
+# cutroom package there with the source folder's own Python, or with python3.12 before
+# `cutroom setup` has made one. -P keeps a folder named cutroom in the caller's folder out of the way.
+self=$0
+while [ -L "$self" ]; do
+	link=$(readlink "$self")
+	case $link in
+	/*) self=$link ;;
+	*) self=$(dirname "$self")/$link ;;
+	esac
+done
+CR=$(cd "$(dirname "$self")/.." && pwd -P)
+export PYTHONDONTWRITEBYTECODE=1
+export PYTHONPATH="$CR${PYTHONPATH:+:$PYTHONPATH}"
+py=$CR/.venv/bin/python
+if [ ! -x "$py" ]; then
+	py=$(command -v python3.12) || { echo "cutroom needs Python 3.12: brew install python@3.12" >&2; exit 1; }
+fi
+exec "$py" -P -m cutroom "$@"

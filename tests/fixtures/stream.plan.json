@@ -1,0 +1,14 @@
+{
+  "id": "stream",
+  "title": "Not spoken about this before",
+  "source": {
+    "video": "tests/fixtures/stream.mp4",
+    "words": "tests/fixtures/stream.words.json"
+  },
+  "formats": ["9x16"],
+  "palette": "paper",
+  "edit": [
+    {"words": [0, 33]}
+  ],
+  "captions": {"preset": "lecture"}
+}

@@ -1,0 +1,11 @@
+{
+  "about": "ElevenLabs' answer to `cutroom sfx make`, written in the shape its API page gives (POST /v1/sound-generation, read on 19 November 2026: https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert). The body of a 200 is the made effect in the asked output format; the test makes it as an MP3.",
+  "request": {
+    "method": "POST",
+    "url": "https://api.elevenlabs.io/v1/sound-generation?output_format=mp3_44100_128",
+    "headers": {"xi-api-key": "<the key>", "Content-Type": "application/json"},
+    "body": {"text": "a heavy wooden door slams shut", "duration_seconds": 1.5}
+  },
+  "status": 200,
+  "headers": {"content-type": "audio/mpeg"}
+}

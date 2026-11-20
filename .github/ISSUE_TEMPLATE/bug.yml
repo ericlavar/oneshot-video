@@ -1,32 +1,32 @@
 name: Bug report
-description: Something failed or came out wrong. Tip — ask your agent to "report a oneshot-video bug" and it fills this in for you.
+description: Something failed or came out wrong. Ask your agent to "report a cutroom bug" and paste what `cutroom report` wrote.
 labels: [bug]
 body:
   - type: input
     id: step
     attributes:
-      label: Which step failed?
-      placeholder: e.g. render.py 9x16, transcribe.py, premiere.py, fcpxml.py import in Resolve
+      label: Which verb failed?
+      placeholder: e.g. cutroom render, cutroom words, cutroom handback --to fcp
     validations:
       required: true
   - type: dropdown
-    id: mode
+    id: job
     attributes:
-      label: Mode
-      options: [Clips, Full edit, Full edit + clips, From scratch, Export only]
+      label: Job
+      options: [Cut, Edit, Make, Other]
   - type: dropdown
     id: harness
     attributes:
       label: Agent
-      options: [Claude Code, Codex CLI, OpenCode, Cursor, Gemini CLI, Other]
+      options: [Claude Code, Codex, Cursor, Gemini CLI, Other]
   - type: textarea
     id: what
     attributes:
-      label: What happened, and what did you expect?
+      label: What happened? What did you expect?
     validations:
       required: true
   - type: textarea
-    id: env
+    id: report
     attributes:
-      label: Output of scripts/doctor.sh and the error
+      label: The bug report `cutroom report` wrote, or the error and what `cutroom doctor` says
       render: text

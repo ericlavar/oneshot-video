@@ -1,0 +1,56 @@
+{
+ "AVAIL:Album": [
+  "Mary_W_Jackson"
+ ],
+ "AVAIL:Center": "HQ",
+ "AVAIL:Creator": null,
+ "AVAIL:DateCreated": "24 June 2020",
+ "AVAIL:Description508": "",
+ "AVAIL:Keywords": [
+  "Mary W. Jackson"
+ ],
+ "AVAIL:Location": "",
+ "AVAIL:MediaType": "video",
+ "AVAIL:NASAID": "NASA names headquarters after Engineer  Mary W. Jackson",
+ "AVAIL:Owner": "cchestnu",
+ "AVAIL:Photographer": "",
+ "AVAIL:SecondaryCreator": "",
+ "AVAIL:Thumbnails": {
+  "large": [
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~large_1.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~large_2.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~large_3.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~large_4.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~large_5.jpg"
+  ],
+  "medium": [
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~medium_1.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~medium_2.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~medium_3.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~medium.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~medium_4.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~medium_5.jpg"
+  ],
+  "small": [
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~small_1.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~small_2.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~small_3.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~small.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~small_4.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~small_5.jpg"
+  ],
+  "thumb": [
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~thumb_1.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~thumb_2.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~thumb_3.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~thumb.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~thumb_4.jpg",
+   "https://images-assets.nasa.gov/video/NASA names headquarters after Engineer  Mary W. Jackson/NASA names headquarters after Engineer  Mary W. Jackson~thumb_5.jpg"
+  ]
+ },
+ "AVAIL:Title": "NASA names headquarters after Engineer  Mary W. Jackson",
+ "QuickTime:Duration": "0:01:30",
+ "QuickTime:ImageHeight": 1080,
+ "QuickTime:ImageWidth": 1920,
+ "QuickTime:VideoFrameRate": 29.97
+}

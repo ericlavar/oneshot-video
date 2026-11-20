@@ -1,0 +1,11 @@
+{
+  "about": "ElevenLabs' answer to `cutroom music make`, written in the shape its API page gives (POST /v1/music, read on 19 November 2026: https://elevenlabs.io/docs/api-reference/music/compose). The body of a 200 is the made file in the asked output format; the test makes it as an MP3 of a drum pattern, since no audio is kept here. The page says the song's id comes in the answer's headers.",
+  "request": {
+    "method": "POST",
+    "url": "https://api.elevenlabs.io/v1/music?output_format=mp3_44100_128",
+    "headers": {"xi-api-key": "<the key>", "Content-Type": "application/json"},
+    "body": {"prompt": "warm lo-fi bed, soft drums, no vocals", "music_length_ms": 45000, "force_instrumental": true}
+  },
+  "status": 200,
+  "headers": {"content-type": "audio/mpeg", "song-id": "fixture-song-0001"}
+}

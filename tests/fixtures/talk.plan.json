@@ -1,0 +1,73 @@
+{
+  "id": "talk",
+  "title": "What a commencement speech is for",
+  "source": {
+    "video": "tests/fixtures/talk.mp4",
+    "words": "tests/fixtures/talk.words.json"
+  },
+  "formats": [
+    "9x16"
+  ],
+  "palette": "paper",
+  "edit": [
+    {
+      "words": [
+        0,
+        31
+      ],
+      "note": "the dance between youth and wisdom"
+    },
+    {
+      "words": [
+        70,
+        102
+      ],
+      "note": "today is different"
+    }
+  ],
+  "captions": {
+    "preset": "lecture"
+  },
+  "segments": [
+    {
+      "a": 0.55,
+      "b": 5.414,
+      "w": [
+        0,
+        12
+      ]
+    },
+    {
+      "a": 5.926,
+      "b": 7.408,
+      "w": [
+        13,
+        16
+      ]
+    },
+    {
+      "a": 8.018,
+      "b": 12.482,
+      "w": [
+        17,
+        31
+      ]
+    },
+    {
+      "a": 30.268,
+      "b": 32.208,
+      "w": [
+        70,
+        76
+      ]
+    },
+    {
+      "a": 32.912,
+      "b": 39.578,
+      "w": [
+        77,
+        102
+      ]
+    }
+  ]
+}

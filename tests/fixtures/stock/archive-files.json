@@ -1,0 +1,31 @@
+{
+ "result": [
+  {
+   "name": "optimizinghybrid.mp4",
+   "source": "original",
+   "mtime": "1509438043",
+   "size": "53361442",
+   "md5": "fd40da639fdad7ae48aaf01e0444e878",
+   "crc32": "dc27b7c1",
+   "sha1": "54c7b4ded8959b47993018f6c1b09e8543175fe7",
+   "format": "MPEG4",
+   "length": "109.23",
+   "height": "720",
+   "width": "1280"
+  },
+  {
+   "name": "optimizinghybrid.ogv",
+   "source": "derivative",
+   "format": "Ogg Video",
+   "original": "optimizinghybrid.mp4",
+   "mtime": "1509438312",
+   "size": "8301811",
+   "md5": "e7b6e926fc28d66c55b3e3f793b54476",
+   "crc32": "bea9f746",
+   "sha1": "346f048638ab2802fcf3a3d69247ffc86e612356",
+   "length": "109.25",
+   "height": "300",
+   "width": "533"
+  }
+ ]
+}

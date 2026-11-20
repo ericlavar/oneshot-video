@@ -1,0 +1,6 @@
+{
+  "about": "ElevenLabs' validation error, in the shape its API page gives for a 422 (a `detail` list, each with `loc`, `msg` and `type`).",
+  "status": 422,
+  "reason": "Unprocessable Entity",
+  "body": {"detail": [{"loc": ["body", "music_length_ms"], "msg": "Input should be less than or equal to 600000", "type": "less_than_equal"}]}
+}

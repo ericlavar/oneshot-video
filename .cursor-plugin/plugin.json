@@ -1,23 +1,25 @@
 {
-  "name": "oneshot-video",
-  "description": "One-shot AI video studio: raw footage to a finished edit, short clips with captions and motion graphics, or a promo from a brief. Local on a Mac; hands timelines to Premiere, Final Cut and Resolve.",
-  "version": "1.0.0",
+  "name": "cutroom",
+  "description": "A video tool for coding agents on a Mac. It cuts short clips out of a long recording, edits a whole talk into one finished video and makes a video from a script, each for a named audience. Hands timelines back to Premiere Pro and Final Cut Pro.",
+  "version": "2.0.0",
   "author": {
     "name": "Karlo Vrancic",
     "url": "https://github.com/kvrancic"
   },
-  "homepage": "https://github.com/kvrancic/oneshot-video",
-  "repository": "https://github.com/kvrancic/oneshot-video",
+  "homepage": "https://github.com/kvrancic/cutroom",
+  "repository": "https://github.com/kvrancic/cutroom",
   "license": "MIT",
   "keywords": [
     "video",
     "video-editing",
     "shorts",
+    "clips",
     "captions",
+    "b-roll",
     "premiere-pro",
     "final-cut-pro",
-    "davinci-resolve",
     "remotion",
     "whisper"
-  ]
+  ],
+  "skills": "./"
 }

@@ -1,0 +1,44 @@
+{
+ "page": 0,
+ "pages": 50,
+ "page_size": 20,
+ "total": 3602,
+ "hits": [
+  {
+   "id": "S1YbPl1NfI",
+   "created_at": "2020-11-12T08:55:42.710Z",
+   "updated_at": "2020-11-12T08:55:42.710Z",
+   "title": "Cutting Wood Building Material With a Circular Electric Saw",
+   "poster": "https://storage.coverr.co/p/QatsCWWAorI71sZ33DkHZREGWruZCHsg",
+   "thumbnail": "https://storage.coverr.co/t/QatsCWWAorI71sZ33DkHZREGWruZCHsg",
+   "description": "A close-up of the circular miter saw lowers and cuts off material",
+   "is_vertical": false,
+   "tags": ["circular saw", "miter saw", "saw"],
+   "downloads": 4,
+   "views": 1,
+   "published_at": "2020-11-15T09:27:18.578Z",
+   "aspect_ratio": "16:9",
+   "duration": 11.625,
+   "max_height": 1152,
+   "max_width": 2048
+  },
+  {
+   "id": "Xr2kV9bQpe",
+   "created_at": "2024-03-02T10:11:12.000Z",
+   "updated_at": "2024-03-02T10:11:12.000Z",
+   "title": "Woman Typing on a Laptop at a Desk",
+   "poster": "https://storage.coverr.co/p/Vt7nQ2pLs9aKe3bRw1xZy5cH8dJm4gFu",
+   "thumbnail": "https://storage.coverr.co/t/Vt7nQ2pLs9aKe3bRw1xZy5cH8dJm4gFu",
+   "description": "Hands typing on a laptop keyboard beside a cup of coffee",
+   "is_vertical": true,
+   "tags": ["laptop", "typing", "office"],
+   "downloads": 912,
+   "views": 4810,
+   "published_at": "2024-03-04T09:00:00.000Z",
+   "aspect_ratio": "9:16",
+   "duration": 9.5,
+   "max_height": 1920,
+   "max_width": 1080
+  }
+ ]
+}

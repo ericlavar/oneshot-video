@@ -1,0 +1,543 @@
+{
+ "batchcomplete": true,
+ "continue": {
+  "gsroffset": 6,
+  "continue": "gsroffset||"
+ },
+ "query": {
+  "pages": [
+   {
+    "pageid": 56841238,
+    "ns": 6,
+    "title": "File:How do people work on Wikipedia.webm",
+    "index": 2,
+    "imagerepository": "local",
+    "videoinfo": [
+     {
+      "size": 9078582,
+      "width": 1280,
+      "height": 720,
+      "duration": 134.934,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/How_do_people_work_on_Wikipedia.webm/500px--How_do_people_work_on_Wikipedia.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 480,
+      "thumbheight": 270,
+      "responsiveUrls": {
+       "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/How_do_people_work_on_Wikipedia.webm/960px--How_do_people_work_on_Wikipedia.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/How_do_people_work_on_Wikipedia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:How_do_people_work_on_Wikipedia.webm",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/56841238",
+      "extmetadata": {
+       "Artist": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/user/wikimediaDE\">wikimediaDE</a>",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC BY 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Creative Commons Attribution 3.0",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/3.0",
+        "source": "commons-desc-page"
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "cc-by-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "video/webm",
+      "derivatives": [
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/How_do_people_work_on_Wikipedia.webm/How_do_people_work_on_Wikipedia.webm.240p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "240p.vp9.webm",
+        "width": 426,
+        "height": 240,
+        "bandwidth": 169480
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/How_do_people_work_on_Wikipedia.webm/How_do_people_work_on_Wikipedia.webm.480p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "480p.vp9.webm",
+        "width": 854,
+        "height": 480,
+        "bandwidth": 309176
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "pageid": 60322027,
+    "ns": 6,
+    "title": "File:Uzo Iweala, Nigerian author, working on movement strategy.webm",
+    "index": 1,
+    "imagerepository": "local",
+    "videoinfo": [
+     {
+      "size": 1467266559,
+      "width": 1920,
+      "height": 1080,
+      "duration": 3904.6240000000003,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm/500px--Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 480,
+      "thumbheight": 270,
+      "responsiveUrls": {
+       "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm/960px--Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Uzo_Iweala,_Nigerian_author,_working_on_movement_strategy.webm",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/60322027",
+      "extmetadata": {
+       "Artist": {
+        "value": "Wikimedia Foundation (unless otherwise noted)",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC BY-SA 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 3.0",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "commons-desc-page"
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "cc-by-sa-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "video/webm",
+      "derivatives": [
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/08/Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm/Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm.240p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "240p.vp9.webm",
+        "width": 426,
+        "height": 240,
+        "bandwidth": 152632
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/08/Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm/Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm.360p.mpeg4.mov",
+        "type": "video/quicktime; codecs=\"mp4v\"",
+        "transcodekey": "360p.mpeg4.mov",
+        "width": 640,
+        "height": 360,
+        "bandwidth": 579296
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/08/Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm/Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm.480p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "480p.vp9.webm",
+        "width": 854,
+        "height": 480,
+        "bandwidth": 274736
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/08/Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm/Uzo_Iweala%2C_Nigerian_author%2C_working_on_movement_strategy.webm.1080p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "1080p.vp9.webm",
+        "width": 1920,
+        "height": 1080,
+        "bandwidth": 835392
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "pageid": 135575328,
+    "ns": 6,
+    "title": "File:Gunman shot by SFPD after impeding arrest and brandishing firearm (26 July 2023).webm",
+    "index": 3,
+    "imagerepository": "local",
+    "videoinfo": [
+     {
+      "size": 238251892,
+      "width": 1920,
+      "height": 1080,
+      "duration": 687.361,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm/500px--Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 480,
+      "thumbheight": 270,
+      "responsiveUrls": {
+       "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm/960px--Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_(26_July_2023).webm",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/135575328",
+      "extmetadata": {
+       "Artist": {
+        "value": "SFPD",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "video/webm",
+      "derivatives": [
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3a/Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm/Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm.240p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "240p.vp9.webm",
+        "width": 426,
+        "height": 240,
+        "bandwidth": 397120
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3a/Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm/Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm.360p.mpeg4.mov",
+        "type": "video/quicktime; codecs=\"mp4v\"",
+        "transcodekey": "360p.mpeg4.mov",
+        "width": 640,
+        "height": 360,
+        "bandwidth": 1132088
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3a/Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm/Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm.480p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "480p.vp9.webm",
+        "width": 854,
+        "height": 480,
+        "bandwidth": 1076624
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3a/Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm/Gunman_shot_by_SFPD_after_impeding_arrest_and_brandishing_firearm_%2826_July_2023%29.webm.1080p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "1080p.vp9.webm",
+        "width": 1920,
+        "height": 1080,
+        "bandwidth": 3992832
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "pageid": 181440807,
+    "ns": 6,
+    "title": "File:Abortion Back-Up Plan; Some Women Are Ordering Abortion Pills Online - NBC Left Field.webm",
+    "index": 5,
+    "imagerepository": "local",
+    "videoinfo": [
+     {
+      "size": 139571562,
+      "width": 1920,
+      "height": 1080,
+      "duration": 791.9010000000001,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Abortion_Back-Up_Plan%3B_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm/500px--Abortion_Back-Up_Plan%3B_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 480,
+      "thumbheight": 270,
+      "responsiveUrls": {
+       "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Abortion_Back-Up_Plan%3B_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm/960px--Abortion_Back-Up_Plan%3B_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Abortion_Back-Up_Plan%3B_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Abortion_Back-Up_Plan;_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/181440807",
+      "extmetadata": {
+       "Artist": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/@NBCNews\">NBC News</a>",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC BY 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Creative Commons Attribution 3.0",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/3.0",
+        "source": "commons-desc-page"
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "cc-by-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "video/webm",
+      "derivatives": [
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d7/Abortion_Back-Up_Plan%3B_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm/Abortion_Back-Up_Plan%3B_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm.240p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "240p.vp9.webm",
+        "width": 426,
+        "height": 240,
+        "bandwidth": 249280
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d7/Abortion_Back-Up_Plan%3B_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm/Abortion_Back-Up_Plan%3B_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm.360p.mpeg4.mov",
+        "type": "video/quicktime; codecs=\"mp4v\"",
+        "transcodekey": "360p.mpeg4.mov",
+        "width": 640,
+        "height": 360,
+        "bandwidth": 1132576
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d7/Abortion_Back-Up_Plan%3B_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm/Abortion_Back-Up_Plan%3B_Some_Women_Are_Ordering_Abortion_Pills_Online_-_NBC_Left_Field.webm.480p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "480p.vp9.webm",
+        "width": 854,
+        "height": 480,
+        "bandwidth": 669096
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "pageid": 181876156,
+    "ns": 6,
+    "title": "File:WP25Mireia.webm",
+    "index": 4,
+    "imagerepository": "local",
+    "videoinfo": [
+     {
+      "size": 12486094,
+      "width": 1080,
+      "height": 1920,
+      "duration": 41.943,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/WP25Mireia.webm/500px--WP25Mireia.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 480,
+      "thumbheight": 853,
+      "responsiveUrls": {
+       "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/WP25Mireia.webm/960px--WP25Mireia.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/WP25Mireia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:WP25Mireia.webm",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/181876156",
+      "extmetadata": {
+       "Artist": {
+        "value": "Wikimedia Foundation; full credits list available in the collapsed table below this infobox.",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "video/webm",
+      "derivatives": [
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/WP25Mireia.webm/WP25Mireia.webm.240p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "240p.vp9.webm",
+        "width": 136,
+        "height": 240,
+        "bandwidth": 238464
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/WP25Mireia.webm/WP25Mireia.webm.360p.mpeg4.mov",
+        "type": "video/quicktime; codecs=\"mp4v\"",
+        "transcodekey": "360p.mpeg4.mov",
+        "width": 202,
+        "height": 360,
+        "bandwidth": 937048
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/WP25Mireia.webm/WP25Mireia.webm.480p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "480p.vp9.webm",
+        "width": 270,
+        "height": 480,
+        "bandwidth": 541328
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/WP25Mireia.webm/WP25Mireia.webm.1080p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "1080p.vp9.webm",
+        "width": 608,
+        "height": 1080,
+        "bandwidth": 1560696
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "pageid": 195751800,
+    "ns": 6,
+    "title": "File:Fake Cop Handcuffs Drunk Man, Gets Arrested Himself by Atlanta Officers.webm",
+    "index": 6,
+    "imagerepository": "local",
+    "videoinfo": [
+     {
+      "size": 65283679,
+      "width": 1920,
+      "height": 1080,
+      "duration": 275.108,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm/500px--Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 480,
+      "thumbheight": 270,
+      "responsiveUrls": {
+       "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm/960px--Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fake_Cop_Handcuffs_Drunk_Man,_Gets_Arrested_Himself_by_Atlanta_Officers.webm",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/195751800",
+      "extmetadata": {
+       "Artist": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/@PoliceActivity\">PoliceActivity</a>",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "video/webm",
+      "derivatives": [
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm/Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm.240p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "240p.vp9.webm",
+        "width": 426,
+        "height": 240,
+        "bandwidth": 348752
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm/Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm.360p.mpeg4.mov",
+        "type": "video/quicktime; codecs=\"mp4v\"",
+        "transcodekey": "360p.mpeg4.mov",
+        "width": 640,
+        "height": 360,
+        "bandwidth": 1133144
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm/Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm.480p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "480p.vp9.webm",
+        "width": 854,
+        "height": 480,
+        "bandwidth": 881640
+       },
+       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm/Fake_Cop_Handcuffs_Drunk_Man%2C_Gets_Arrested_Himself_by_Atlanta_Officers.webm.1080p.vp9.webm",
+        "type": "video/webm; codecs=\"vp9, opus\"",
+        "transcodekey": "1080p.vp9.webm",
+        "width": 1920,
+        "height": 1080,
+        "bandwidth": 2852264
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

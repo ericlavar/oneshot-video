@@ -1,0 +1,54 @@
+{
+ "responseHeader": {
+  "status": 0,
+  "QTime": 287,
+  "params": {
+   "query": "(((text:engineers OR text:engineers OR text__reviews:engineers)(text:working OR text:working OR text__reviews:working)(text:computers OR text:computers OR text__reviews:computers)) OR (text:&quot;engineers working at computers&quot; OR text:&quot;engineers working at computers&quot; OR text__reviews:&quot;engineers working at computers&quot;)) AND mediatype:movies AND licenseurl:*",
+   "qin": "(engineers working at computers) AND mediatype:movies AND licenseurl:*",
+   "fields": "identifier,title,creator,licenseurl",
+   "wt": "json",
+   "rows": 6,
+   "start": 0
+  }
+ },
+ "response": {
+  "numFound": 23,
+  "start": 0,
+  "docs": [
+   {
+    "creator": "A community television station",
+    "identifier": "community-tv-talk-show-0603",
+    "licenseurl": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "A community talk show, June 3"
+   },
+   {
+    "identifier": "the-dolphin-experiment-of-john-c.-lilly",
+    "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "title": "The Dolphin Experiment Of John C. Lilly"
+   },
+   {
+    "creator": "TWiT",
+    "identifier": "Tech_News_Today_160",
+    "licenseurl": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "title": "Tech News Today 160: Peaced Off"
+   },
+   {
+    "identifier": "44174fisherbodytheinnovatorsvwr",
+    "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "title": "FISHER BODY GENERAL MOTORS AUTOMOBILE MANUFACTURE \"THE INNOVATORS\" 44174"
+   },
+   {
+    "creator": "Voice of America News",
+    "identifier": "optimizinghybrid",
+    "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "Optimizing Efficiency of Hybrid Cars"
+   },
+   {
+    "creator": "media.ccc.de",
+    "identifier": "youtube-OTys3VzCe7o",
+    "licenseurl": "https://creativecommons.org/licenses/by/3.0/",
+    "title": "35C3 - The Mars Rover On-board Computer"
+   }
+  ]
+ }
+}
